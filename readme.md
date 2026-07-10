@@ -128,5 +128,3 @@ int main() {
 
     return 0;
 }
-
-# The final screenshots of the website
